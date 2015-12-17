@@ -1,5 +1,4 @@
 # Media Industry Link
-![example](http://voqov.dothome.co.kr/git/page.png)
 
 전공 내 교과목 전체를 권장이수 순서로 나열하여 기업의 업종에 맞는 직무를 수행하기 위한 '핵심과목'과 '관련과목'의 흐름이 직무에 매칭되는 것을 한누에 볼 수 있는 '교과과정-직무 연계도'를 작성한다.
 
